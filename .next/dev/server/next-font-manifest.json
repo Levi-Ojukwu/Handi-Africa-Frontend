@@ -1,26 +1,18 @@
 {
   "app": {
-    "[project]/Downloads/chat-to-website/app/_not-found/page": [
+    "[project]/Desktop/Handi-Africa-Frontend/app/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
-    "[project]/Downloads/chat-to-website/app/login/page": [
+    "[project]/Desktop/Handi-Africa-Frontend/app/providers/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
-    "[project]/Downloads/chat-to-website/app/page": [
+    "[project]/Desktop/Handi-Africa-Frontend/app/services/[id]/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ],
-    "[project]/Downloads/chat-to-website/app/providers/page": [
-      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
-      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
-    ],
-    "[project]/Downloads/chat-to-website/app/services/page": [
-      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
-      "static/media/797e433ab948586e-s.p.dbea232f.woff2"
-    ],
-    "[project]/Downloads/chat-to-website/app/signup/page": [
+    "[project]/Desktop/Handi-Africa-Frontend/app/services/page": [
       "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
       "static/media/797e433ab948586e-s.p.dbea232f.woff2"
     ]
