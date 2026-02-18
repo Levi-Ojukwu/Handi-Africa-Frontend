@@ -293,8 +293,8 @@
     },
     "distDirRoot": ".next"
   },
-  "appDir": "/Users/mac/Downloads/chat-to-website",
-  "relativeAppDir": "Downloads/chat-to-website",
+  "appDir": "/Users/mac/Desktop/Handi-Africa-Frontend",
+  "relativeAppDir": "Desktop/Handi-Africa-Frontend",
   "files": [
     ".next/routes-manifest.json",
     ".next/server/pages-manifest.json",

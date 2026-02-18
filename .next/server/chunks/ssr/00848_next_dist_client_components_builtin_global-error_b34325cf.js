@@ -1,0 +1,3 @@
+module.exports=[74289,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(93058);a.n(d("[project]/Desktop/Handi-Africa-Frontend/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},2582,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(93058);a.n(d("[project]/Desktop/Handi-Africa-Frontend/node_modules/next/dist/client/components/builtin/global-error.js"))},14796,a=>{"use strict";a.i(74289);var b=a.i(2582);a.n(b)}];
+
+//# sourceMappingURL=00848_next_dist_client_components_builtin_global-error_b34325cf.js.map
